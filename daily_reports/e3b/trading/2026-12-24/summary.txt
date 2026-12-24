@@ -1,15 +1,15 @@
-E3b Daily Trading Signal — 2026-12-24 @ 121009 UTC
+E3b Daily Trading Signal — 2026-12-24 @ 173457 UTC
 ==================================================
 
   Alert type:     INFO
   ℹ Сигнал не изменился
-  Сигнал «BUY» уже был выдан в 2026-12-23. Если уже отреагировал — повторно ничего делать не нужно.
+  Сигнал «BUY» уже был выдан в 2026-12-24. Если уже отреагировал — повторно ничего делать не нужно.
 
   Date:           2026-12-24T00:00:00
-  Silver close:   $42.60
-  Probability:    p_up = 0.9219
+  Silver close:   $42.80
+  Probability:    p_up = 0.9372
   Current signal: BUY
-  Previous:       BUY (2026-12-23)
+  Previous:       BUY (2026-12-24)
 
 Trade execution params:
   Entry threshold:  0.48
